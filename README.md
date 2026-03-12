@@ -1,3 +1,8 @@
+![Python](https://img.shields.io/badge/Python-3.10+-blue)
+![LangGraph](https://img.shields.io/badge/Framework-LangGraph-green)
+![LLM](https://img.shields.io/badge/LLM-Groq%20Llama--3.3--70B-orange)
+![UI](https://img.shields.io/badge/UI-Streamlit-red)
+![License](https://img.shields.io/badge/License-MIT-lightgrey)
 # 🌍 Deep Research AI Web Search Agent
 
 A **production-grade multi-agent research system** that retrieves live internet information and generates structured answers using **LLM reasoning**, **web search tools**, and **agent orchestration**.
@@ -15,7 +20,8 @@ This project was developed as part of the **Slooze AI Engineer Technical Challen
 
 ## Demo
 
-![Demo](demo.png)
+![Demo](<img width="1470" height="738" alt="Demo" src="https://github.com/user-attachments/assets/d58e37f2-bd7f-4f2b-86a0-450bd935979f" />
+)
 
 ## Quick Start
 
@@ -40,23 +46,6 @@ Benefits:
 • better retrieval grounding  
 • improved answer reliability  
 • scalable architecture for complex research tasks
-
----
-
-## Example Query
-
-What are the latest MacBook specifications in 2026?
-
-## Example Output
-
-Answer:
-Recent MacBook models feature Apple's latest M-series chips...
-
-Sources:
-- link1
-- link2
-
----
 
 # 🚀 Key Features
 
